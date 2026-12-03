@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Capturas originais
+*.pcap
+*.pcapng
+*.pcap.zip
+
+# Arquivos temporários
+*.tmp
+*.bak
+
+# Credenciais
+.env
+*.pem
+*.key
